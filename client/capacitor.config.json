@@ -1,0 +1,6 @@
+{
+  "appId": "com.calofy.nutritiontracker",
+  "appName": "CALOFY",
+  "webDir": "dist",
+  "androidScheme": "https"
+}

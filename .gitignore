@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+uploads/
+coverage/
+
+jdk-27_linux-aarch64_bin.tar.gz
+jdk-27_windows-x64_bin.exe
